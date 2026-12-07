@@ -1,6 +1,6 @@
-% cvstyle-en.sty — One-page A4 CV (English), HUIT brand palette.
+% cvstyle-en.sty — Single-column A4 white-background software engineer CV (English).
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{cvstyle-en}[2026/12/07 English CV]
+\ProvidesPackage{cvstyle-en}[2026/12/07 Single-column English CV]
 
 % ---------- Language, fonts ----------
 \RequirePackage{fontspec}
@@ -10,104 +10,73 @@
   ItalicFont=*-Italic, BoldItalicFont=*-SemiBoldItalic]
 \newfontfamily\cvname{Inter}[Extension=.otf, UprightFont=*-ExtraBold]
 \newfontfamily\cvhead{Inter}[Extension=.otf, UprightFont=*-Bold]
-\newfontfamily\cvlabel{Inter}[Extension=.otf, UprightFont=*-SemiBold, LetterSpace=12]
+\newfontfamily\cvlabel{Inter}[Extension=.otf, UprightFont=*-SemiBold, LetterSpace=10]
 \newfontfamily\cvlight{Inter}[Extension=.otf, UprightFont=*-Light]
-\RequirePackage{fontawesome5}
 \setlength{\emergencystretch}{3em}
 \hbadness=4000
+\hyphenpenalty=5000
+\exhyphenpenalty=5000
 
-% ---------- Palette (HUIT 2023 identity) ----------
+% ---------- Neutral palette on pure white ----------
 \RequirePackage{xcolor}
-\definecolor{ink}{HTML}{034EA2}
-\definecolor{inklight}{HTML}{2073B7}
-\definecolor{accent}{HTML}{ED1C24}
-\definecolor{huitblue2}{HTML}{2073B7}
-\definecolor{huityellow}{HTML}{FFC319}
-\definecolor{accentsoft}{HTML}{FFC319}
-\definecolor{textdark}{HTML}{1F2937}
-\definecolor{muted}{HTML}{6B7280}
-\definecolor{rulegray}{HTML}{E1E7EF}
-\definecolor{paper}{HTML}{F2F5FA}
+\definecolor{textprimary}{HTML}{111827}
+\definecolor{textbody}{HTML}{1F2937}
+\definecolor{textmuted}{HTML}{4B5563}
+\definecolor{ruleline}{HTML}{B8C4D4}
+\definecolor{ruleheader}{HTML}{64748B}
+\definecolor{bulletgray}{HTML}{374151}
 
-% ---------- Page layout ----------
-\RequirePackage[a4paper, top=1.2cm, bottom=1.1cm, left=0.85cm, right=1.15cm]{geometry}
-\newlength{\sidebarwidth}\setlength{\sidebarwidth}{6.75cm}
-\RequirePackage{tikz}
-\RequirePackage{graphicx}
-\graphicspath{{figures/}}
-\RequirePackage{paracol}
-\setlength{\columnsep}{1.35cm}
-\columnratio{0.305}
-\AddToHook{shipout/background}{%
-  \begin{tikzpicture}[remember picture, overlay]
-    \fill[ink] (current page.north west) rectangle ([xshift=\sidebarwidth]current page.south west);
-  \end{tikzpicture}}
+% ---------- Single-column A4 page layout ----------
+\RequirePackage[a4paper, top=1.15cm, bottom=1.05cm, left=1.25cm, right=1.25cm]{geometry}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\color{textdark}
+\color{textbody}
 \RequirePackage{enumitem}
 \RequirePackage{needspace}
 \RequirePackage[hidelinks]{hyperref}
 
-% ---------- Left column ----------
-\newcommand{\avatar}[1]{%
-  \begin{center}
-  \IfFileExists{figures/avatar.jpg}{%
-    \tikz\node[circle, minimum size=3.1cm, inner sep=0, draw=huityellow, line width=2pt, path picture={
-      \node at (path picture bounding box.center) {\includegraphics[width=3.1cm]{figures/avatar.jpg}};}] {};%
-  }{%
-    \tikz{\fill[white] (0,0) circle (1.5cm); \draw[huityellow, line width=2.2pt] (0,0) circle (1.62cm);
-      \node[text=ink] at (0,0) {\cvname\fontsize{32}{32}\selectfont #1};}%
-  }%
-  \end{center}\vspace{4pt}}
+% ---------- Normalized typography ----------
+\newcommand{\cvbodyfont}{\fontsize{8.8}{12.1}\selectfont}
+\newcommand{\cvmetafont}{\fontsize{8.3}{11.2}\selectfont}
+\newcommand{\cvtitlefont}{\cvhead\fontsize{9.3}{12.0}\selectfont}
+\newcommand{\cvsecfont}{\cvlabel\fontsize{8.5}{11.0}\selectfont}
 
-\newcommand{\sidesection}[1]{%
-  \vspace{12pt}%
-  {\cvlabel\footnotesize\color{white}\MakeUppercase{#1}}\par\vspace{4pt}%
-  {\color{huityellow}\rule{0.8cm}{1.8pt}}\par\vspace{6pt}}
-
-\newcommand{\contact}[2]{%
-  \begin{tabular}{@{}p{0.5cm}@{}p{\dimexpr\linewidth-0.5cm}@{}}
-    {\color{accentsoft}\footnotesize#1} & {\footnotesize\color{white}#2}
-  \end{tabular}\par\vspace{4pt}}
-
-\newcommand{\skill}[2]{%
-  {\footnotesize\color{white}#1}\par\vspace{2.5pt}%
-  \begin{tikzpicture}
-    \fill[white, opacity=0.22, rounded corners=1.2pt] (0,0) rectangle (\linewidth,3pt);
-    \fill[huityellow, rounded corners=1.2pt] (0,0) rectangle (#2\linewidth,3pt);
-  \end{tikzpicture}\par\vspace{5.5pt}}
-
-\newcommand{\tagitem}[1]{%
-  \tikz[baseline=(t.base)]\node[fill=white, fill opacity=0.16, text opacity=1, rounded corners=2pt, inner xsep=4.5pt, inner ysep=2.5pt,
-    text=white, font=\scriptsize] (t) {#1};\hspace{2pt}\allowbreak}
-
-\newcommand{\tags}[1]{{\raggedright\lineskip=3.5pt #1\par}}
-
-\newcommand{\sidetext}[1]{{\raggedright\footnotesize\color{white!88!ink}#1\par}}
-
-% ---------- Right column ----------
+% ---------- Page header ----------
 \newcommand{\cvheader}[3]{%
-  {\cvname\fontsize{25}{28}\selectfont\color{ink}#1}\par\vspace{3pt}
-  {\cvhead\normalsize\color{accent}#2}\par\vspace{7pt}
-  {\color{textdark!85}\footnotesize #3\par}\vspace{2pt}}
+  {\cvname\fontsize{20}{23}\selectfont\color{textprimary}#1}\par\vspace{2.5pt}
+  {\cvhead\fontsize{9.8}{12.2}\selectfont\color{textmuted}#2}\par\vspace{4pt}
+  {\cvmetafont\color{textmuted}#3}\par\vspace{6.5pt}
+  {\color{ruleheader}\hrule height 0.75pt}\par\vspace{3pt}}
 
+% ---------- Section heading ----------
 \newcommand{\cvsection}[1]{%
-  \Needspace{3\baselineskip}\vspace{10pt}%
-  {\cvlabel\footnotesize\color{ink}\MakeUppercase{#1}}\hspace{7pt}%
-  {\color{rulegray}\leaders\hrule height 0.8pt\hfill\kern0pt}\par\vspace{6pt}}
+  \Needspace{3\baselineskip}\vspace{8.5pt}%
+  {\cvsecfont\color{textprimary}\strut\MakeUppercase{#1}}\par\vspace{2pt}%
+  {\color{ruleline}\hrule height 0.55pt}\par\vspace{5pt}}
 
+% ---------- Summary block ----------
+\newcommand{\cvsummary}[1]{%
+  {\cvbodyfont\color{textbody}#1\par}\vspace{2pt}}
+
+% ---------- Grouped skill line ----------
+\newcommand{\cvskillrow}[2]{%
+  {\cvbodyfont\textbf{\color{textprimary}#1:}\hspace{0.35em}\color{textbody}#2\par}\vspace{2.2pt}}
+
+% ---------- Experience / project / education entry ----------
 \newcommand{\cventry}[5]{%
   \Needspace{2.5\baselineskip}%
-  {\cvhead\small\color{textdark}#1}\hfill{\footnotesize\color{muted}#3}\par\vspace{1pt}
-  {\footnotesize\color{accent}#2}\ifx\relax#4\relax\else{\footnotesize\color{muted}\enskip\textperiodcentered\enskip#4}\fi\par
-  \vspace{2pt}#5\vspace{6pt}}
+  {\cvtitlefont\color{textprimary}#1}%
+  \if\relax\detokenize{#2}\relax\else{\cvbodyfont\color{textmuted}\enskip\textemdash\enskip#2}\fi
+  \hfill
+  {\cvmetafont\color{textmuted}%
+    \if\relax\detokenize{#4}\relax\else#4\enskip\textperiodcentered\enskip\fi
+    #3}\par
+  \if\relax\detokenize{#5}\relax\vspace{3.5pt}\else\vspace{1.8pt}#5\vspace{5.5pt}\fi}
 
-\newcommand{\cvlogo}{\raisebox{-0.28em}{\includegraphics[height=1.2em]{logo-huit-emblem}}\hspace{0.3em}}
-
+% ---------- Bullet list ----------
 \newlist{cvitems}{itemize}{1}
-\setlist[cvitems]{label={\color{accent}\scriptsize\textbullet}, leftmargin=0.95em, itemsep=1.2pt, topsep=1pt,
-  font=\footnotesize, before=\footnotesize}
+\setlist[cvitems]{label={\color{bulletgray}\scriptsize\textbullet}, leftmargin=1.15em, itemsep=1.8pt, topsep=1pt,
+  parsep=0pt, partopsep=0pt, before=\cvbodyfont}
 
 \endinput

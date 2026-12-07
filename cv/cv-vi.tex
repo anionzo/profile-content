@@ -1,89 +1,67 @@
-% CV tiếng Việt một trang A4. Build: .\build-cv.ps1 -> ..\files\resume-vi.pdf
+% CV tiếng Việt 1 cột A4 nền trắng. Build: .\build-cv.ps1 -> ..\files\resume-vi.pdf
 \documentclass[10pt]{article}
 \usepackage{cvstyle}
 
 \begin{document}
-\begin{paracol}{2}
-% ================= CỘT TRÁI =================
-\avatar{MT}
 
-\sidesection{Liên hệ}
-\contact{\faEnvelope}{\href{mailto:anionzo.ai@gmail.com}{anionzo.ai@gmail.com}}
-\contact{\faMapMarker*}{TP. Hồ Chí Minh, Việt Nam}
-\contact{\faLinkedin}{\href{https://linkedin.com/in/anionzo}{linkedin.com/in/anionzo}}
-\contact{\faGithub}{\href{https://github.com/anionzo}{github.com/anionzo}}
-
-\sidesection{Kỹ năng chính}
-\skill{.NET 8 / .NET 10, ASP.NET Core}{0.92}
-\skill{Angular 18, React 19, Next.js 15}{0.88}
-\skill{SQL Server, Tối ưu Index/Query}{0.90}
-\skill{Multi-Agent AI, Modular RAG}{0.85}
-\skill{C++17 / JUCE 8, Go, Flutter}{0.74}
-
-\sidesection{Công nghệ \& Hạ tầng}
-\tags{%
-  \tagitem{TypeScript}
-  \tagitem{EF Core}
-  \tagitem{Tailwind v4}
-  \tagitem{PostgreSQL}
-  \tagitem{Redis}
-  \tagitem{Kafka}
-  \tagitem{MinIO}
-  \tagitem{Docker}
-  \tagitem{OpenXML}
-  \tagitem{Python}
-  \tagitem{Git/CI}
-}
-
-\sidesection{Ngôn ngữ}
-\skill{Tiếng Việt (Bản ngữ)}{1.0}
-\skill{Tiếng Anh (Đọc viết kỹ thuật)}{0.78}
-
-\sidesection{Sở thích}
-\sidetext{Chạy bộ \textasciitilde{}5\,km mỗi tối, nghe nhạc, đọc sách và học đàn Tranh (Guzheng).}
-
-% ================= CỘT PHẢI =================
-\switchcolumn
 \cvheader{Mai Trung Tiến}{Full Stack Developer \textperiodcentered\ anionzo}{%
-  Kỹ sư phần mềm Full Stack với 3,5 năm kinh nghiệm thiết kế, phát triển và vận hành các hệ thống web bền bỉ
-  (.NET 8/10, Angular, React/Next.js, SQL Server). Hiện trực tiếp xây dựng và bảo trì 6 hệ thống lõi tại IDX HUIT
-  cùng 4 dự án nền tảng, AI và sản phẩm độc lập (10 dự án thực tế).}
+  TP. Hồ Chí Minh, Việt Nam \enskip\textperiodcentered\enskip
+  \href{mailto:anionzo.ai@gmail.com}{anionzo.ai@gmail.com} \enskip\textperiodcentered\enskip
+  \href{https://github.com/anionzo}{github.com/anionzo} \enskip\textperiodcentered\enskip
+  \href{https://linkedin.com/in/anionzo}{linkedin.com/in/anionzo}}
+
+\cvsection{Tóm tắt}
+\cvsummary{%
+  Kỹ sư phần mềm Full Stack với \textasciitilde{}3,5 năm kinh nghiệm thiết kế, phát triển và vận hành các hệ thống web
+  chịu tải bền bỉ (.NET 8/10, Angular 18, React 19, Next.js 15, SQL Server); trực tiếp xây dựng và vận hành 6 hệ thống
+  tại IDX HUIT cùng các dự án nền tảng dữ liệu dùng chung, Multi-Agent AI và audio DSP C++17 real-time.}
+
+\cvsection{Kỹ năng kỹ thuật}
+\cvskillrow{Backend \& Hệ thống}{.NET 8/10, ASP.NET Core, RESTful API, EF Core, Go (Chi v5, pgx/v5), C++17 / JUCE 8 Real-time DSP}
+\cvskillrow{Frontend \& Mobile}{React 19, Next.js 15, Angular 18, TypeScript, Tailwind CSS v4, Ant Design, Flutter / Dart}
+\cvskillrow{Dữ liệu \& Hạ tầng}{SQL Server (Query \& Index Tuning), PostgreSQL, Redis, Kafka, MinIO, Docker, OpenXML Excel, Git / CI-CD}
+\cvskillrow{AI \& Ngôn ngữ}{Multi-Agent Systems, Modular RAG (BM25), Python; Tiếng Việt (Bản ngữ), Tiếng Anh (Đọc viết kỹ thuật)}
 
 \cvsection{Kinh nghiệm làm việc}
 \cventry{Full Stack Developer}{IDX HUIT}{03/2025 -- nay}{TP. Hồ Chí Minh}{%
   \begin{cvitems}
-    \item \textbf{Sinh hoạt Công dân \& Cổng TT Sinh viên:} phát triển API .NET 8, Next.js 15 và Angular 18 chịu tải 700 sinh viên thi đồng thời; vận hành cổng 3 tầng SSO (Identity Server, Microsoft 365 OAuth), Redis, Kafka và MinIO.
-    \item \textbf{Quản lý Điểm Rèn luyện (DRL) \& Công tác Xã hội (CTXH):} xây dựng trọn gói phân hệ Quản trị (Angular 18, OpenXML Excel) và Cổng Sinh viên (React 19, Tailwind v4, điểm danh mã QR di động, nộp ảnh minh chứng MinIO), xét đặc cách/bảo lưu và cấp chứng nhận.
+    \item \textbf{Sinh hoạt Công dân \& Cổng Thông tin Sinh viên:} phát triển hệ thống thi (.NET 8, Next.js 15, Angular 18) chịu tải \textasciitilde{}700 sinh viên đồng thời; vận hành cổng 3 tầng SSO (Identity Server, Microsoft 365 OAuth), Redis, Kafka, MinIO.
+    \item \textbf{Quản lý Điểm Rèn luyện (DRL) \& Công tác Xã hội (CTXH):} xây dựng hai phân hệ Quản trị (Angular 18, OpenXML Excel) và Cổng Sinh viên di động (React 19, Tailwind CSS v4, điểm danh mã QR, nộp ảnh minh chứng MinIO), xử lý xét đặc cách/bảo lưu và cấp chứng nhận.
     \item \textbf{Quản lý Khoa \& Quản lý Đào tạo:} triển khai phân quyền theo đơn vị, trình dựng báo cáo học vụ động, tối ưu chỉ mục SQL Server và tách luồng xuất Excel dung lượng lớn.
-    \item \textbf{Cơ sở Dữ liệu Dùng chung (.NET 10, React 19):} triển khai kiến trúc đa thuê, 10 khung màn hình chuẩn hóa (Wizard nhập Excel 4 bước, duyệt/chốt kỳ, Cockpit BGH), quét tệp ClamAV/Defender và kiểm thử tích hợp xUnit.
+    \item \textbf{Cơ sở Dữ liệu Dùng chung (.NET 10, React 19):} thiết kế kiến trúc đa thuê (multi-tenant) với 10 khung màn hình chuẩn hóa (Wizard nhập Excel 4 bước, duyệt/chốt kỳ, Cockpit BGH), quét tệp ClamAV/Defender và kiểm thử tích hợp xUnit.
   \end{cvitems}}
 
 \cventry{Freelance Developer}{Freelance}{03/2023 -- nay}{TP. Hồ Chí Minh}{%
   \begin{cvitems}
-    \item Xây dựng website sản phẩm, tiếp quản bảo trì mã nguồn sẵn có và phát triển công cụ tự động hóa chuẩn hóa dữ liệu, xuất báo cáo Excel cho doanh nghiệp.
-    \item Ứng dụng quy trình phối hợp nhiều AI Agent vào lập đặc tả, cài đặt tính năng, kiểm thử và rà soát chất lượng mã nguồn.
+    \item Xây dựng website sản phẩm, bảo trì mã nguồn sẵn có và tự động hóa chuẩn hóa dữ liệu, xuất báo cáo Excel cho doanh nghiệp.
+    \item Ứng dụng quy trình phối hợp Multi-Agent AI vào lập đặc tả, cài đặt tính năng, kiểm thử và rà soát chất lượng mã nguồn.
   \end{cvitems}}
-
-\cvsection{Học vấn}
-\cventry{Thạc sĩ Công nghệ Thông tin}{\cvlogo Trường Đại học Công Thương TP. HCM (HUIT)}{2024 -- 2026}{}{%
-  \begin{cvitems}
-    \item Đã hoàn thành \textperiodcentered\ Đề án ứng dụng \textbf{MAS-HUIT} (hướng dẫn: TS. Nguyễn Hồng Vũ): trợ lý AI đa tác tử đạt điểm bám ngữ cảnh 4,95/5 trên bộ kiểm thử 1.755 câu hỏi.
-  \end{cvitems}}
-\cventry{Cử nhân Công nghệ Thông tin}{\cvlogo Trường Đại học Công Thương TP. HCM (HUIT)}{2020 -- 2024}{}{}
 
 \cvsection{Dự án tiêu biểu}
 \cventry{Trợ lý AI Đa tác tử cho Phòng ban (MAS-HUIT)}{Đề án Thạc sĩ CNTT \textperiodcentered\ HUIT}{2026}{}{%
   \begin{cvitems}
-    \item Modular RAG kết hợp truy xuất BM25 (\texttt{top\_k=3}) trên 21 văn bản quy chế (620 đoạn), đạt 1.738/1.755 câu trả lời hợp lệ và độ bám ngữ cảnh 4,95/5.
-  \end{cvitems}}
-\cventry{Bộ Audio DSP Plugin dòng THM}{Sản phẩm độc lập \textperiodcentered\ MTT Audio}{2026}{}{%
-  \begin{cvitems}
-    \item Chuỗi 4 plugin C++17 \& JUCE 8 (Digital EQ 24-band, Analog EQ, Enhancer, Noise Suppressor SPP-MMSE Live/HQ), đóng gói VST3/AU/CLAP đa nền tảng Windows x64 \& macOS Universal.
-  \end{cvitems}}
-\cventry{Constellation \textperiodcentered\ Ứng dụng Calm Computing (Quire)}{Sản phẩm cá nhân}{2026}{}{%
-  \begin{cvitems}
-    \item Client Flutter/Dart (Web \& Android) kết nối Go BFF (Chi v5, \texttt{pgx/v5}), xác thực JWT + HttpOnly refresh cookie, đồng bộ realtime SSE và cơ sở dữ liệu PostgreSQL.
+    \item Kiến trúc Modular RAG kết hợp truy xuất BM25 (top\_k=3) trên 21 văn bản quy chế (620 đoạn), đạt 1.738/1.755 câu trả lời hợp lệ và độ bám ngữ cảnh \textbf{4,95/5}.
   \end{cvitems}}
 
-\end{paracol}
+\cventry{Bộ 4 Audio DSP Plugin dòng THM}{MTT Audio}{2026}{}{%
+  \begin{cvitems}
+    \item \textbf{Kiến trúc hệ thống:} lõi C++17 thuần tách khỏi UI JUCE 8 (luồng real-time không cấp phát động/mutex), đóng gói đa định dạng VST3/AU/CLAP/Standalone với CXX\_VISIBILITY\_PRESET hidden cho Windows x64 và macOS Universal.
+    \item \textit{THM Digital EQ:} EQ tham số \& động 24 dải (Vicanek matched biquad + Cytomic SVF), 3 chế độ pha (Zero/Natural/Linear), FFT Spectrum Grab/Match, M/S và Auto-Gain.
+    \item \textit{THM Analog EQ:} hai chế độ Clean \& Console tự thu hẹp Q theo gain, khớp Nyquist và High Cut bất biến xung.
+    \item \textit{THM Enhancer:} phân tần 5 dải (LR4 SVF + AP2), nén từng dải, bão hòa hài lẻ (ADAA / 4x FIR), \mbox{TransientShaper} và M/S Spread.
+    \item \textit{THM Noise Suppressor:} SPP-MMSE + DD/LSA với Live FIR pha tối thiểu 256 tap thiết kế bằng cepstrum (độ trễ 0) \& HQ STFT OLA, nút LISTEN và đồng hồ REMOVED.
+  \end{cvitems}}
+
+\cventry{Constellation \textperiodcentered\ Quire}{Sản phẩm cá nhân}{2026}{}{%
+  \begin{cvitems}
+    \item Client Flutter/Dart (Web \& Android) kết nối Go BFF (Chi v5, pgx/v5), xác thực JWT + HttpOnly refresh cookie, đồng bộ realtime SSE và cơ sở dữ liệu PostgreSQL.
+  \end{cvitems}}
+
+\cvsection{Học vấn}
+\cventry{Thạc sĩ Công nghệ Thông tin}{Trường Đại học Công Thương TP. HCM (HUIT)}{2024 -- 2026}{}{%
+  \begin{cvitems}
+    \item Đã hoàn thành \textperiodcentered\ Đề án ứng dụng \textbf{MAS-HUIT} (hướng dẫn: TS. Nguyễn Hồng Vũ, độ bám ngữ cảnh 4,95/5).
+  \end{cvitems}}
+\cventry{Cử nhân Công nghệ Thông tin}{Trường Đại học Công Thương TP. HCM (HUIT)}{2020 -- 2024}{}{}
+
 \end{document}

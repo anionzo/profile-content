@@ -1,89 +1,67 @@
-% One-page A4 English CV. Build: .\build-cv.ps1 -> ..\files\resume-en.pdf
+% Single-column A4 white-background English CV. Build: .\build-cv.ps1 -> ..\files\resume-en.pdf
 \documentclass[10pt]{article}
 \usepackage{cvstyle-en}
 
 \begin{document}
-\begin{paracol}{2}
-% ================= LEFT COLUMN =================
-\avatar{MT}
 
-\sidesection{Contact}
-\contact{\faEnvelope}{\href{mailto:anionzo.ai@gmail.com}{anionzo.ai@gmail.com}}
-\contact{\faMapMarker*}{Ho Chi Minh City, Vietnam}
-\contact{\faLinkedin}{\href{https://linkedin.com/in/anionzo}{linkedin.com/in/anionzo}}
-\contact{\faGithub}{\href{https://github.com/anionzo}{github.com/anionzo}}
-
-\sidesection{Core Skills}
-\skill{.NET 8 / .NET 10, ASP.NET Core}{0.92}
-\skill{Angular 18, React 19, Next.js 15}{0.88}
-\skill{SQL Server, Query \& Index Tuning}{0.90}
-\skill{Multi-Agent AI, Modular RAG}{0.85}
-\skill{C++17 / JUCE 8, Go, Flutter}{0.74}
-
-\sidesection{Tech \& Infra}
-\tags{%
-  \tagitem{TypeScript}
-  \tagitem{EF Core}
-  \tagitem{Tailwind v4}
-  \tagitem{PostgreSQL}
-  \tagitem{Redis}
-  \tagitem{Kafka}
-  \tagitem{MinIO}
-  \tagitem{Docker}
-  \tagitem{OpenXML}
-  \tagitem{Python}
-  \tagitem{Git/CI}
-}
-
-\sidesection{Languages}
-\skill{Vietnamese (Native)}{1.0}
-\skill{English (Technical Proficiency)}{0.78}
-
-\sidesection{Interests}
-\sidetext{\textasciitilde{}5\,km evening runs, music, reading, and learning to play the Guzheng (\textit{đàn Tranh}).}
-
-% ================= RIGHT COLUMN =================
-\switchcolumn
 \cvheader{Mai Trung Tiến}{Full Stack Developer \textperiodcentered\ anionzo}{%
-  Full Stack Software Engineer with 3.5 years of experience designing, building, and operating resilient web
-  platforms (.NET 8/10, Angular, React/Next.js, SQL Server). Currently maintaining 6 core production systems at
-  IDX HUIT alongside 4 active platform, AI, and independent product initiatives (10 real-world projects).}
+  Ho Chi Minh City, Vietnam \enskip\textperiodcentered\enskip
+  \href{mailto:anionzo.ai@gmail.com}{anionzo.ai@gmail.com} \enskip\textperiodcentered\enskip
+  \href{https://github.com/anionzo}{github.com/anionzo} \enskip\textperiodcentered\enskip
+  \href{https://linkedin.com/in/anionzo}{linkedin.com/in/anionzo}}
 
-\cvsection{Experience}
+\cvsection{Summary}
+\cvsummary{%
+  Full Stack Software Engineer with \textasciitilde{}3.5 years of experience designing, building, and operating resilient
+  web systems (.NET 8/10, Angular 18, React 19, Next.js 15, SQL Server); directly building and operating 6 production
+  systems at IDX HUIT alongside shared data governance, Multi-Agent AI, and real-time C++17 audio DSP projects.}
+
+\cvsection{Technical Skills}
+\cvskillrow{Backend \& Systems}{.NET 8 / .NET 10, ASP.NET Core, RESTful API, EF Core, Go (Chi v5, pgx/v5), C++17 / JUCE 8 Real-time DSP}
+\cvskillrow{Frontend \& Mobile}{React 19, Next.js 15, Angular 18, TypeScript, Tailwind CSS v4, Ant Design, Flutter / Dart}
+\cvskillrow{Data \& Infrastructure}{SQL Server (Query \& Index Tuning), PostgreSQL, Redis, Kafka, MinIO, Docker, OpenXML Excel, Git / CI-CD}
+\cvskillrow{AI \& Languages}{Multi-Agent Systems, Modular RAG (BM25), Python; Vietnamese (Native), English (Technical Proficiency)}
+
+\cvsection{Work Experience}
 \cventry{Full Stack Developer}{IDX HUIT}{03/2025 -- Present}{Ho Chi Minh City}{%
   \begin{cvitems}
-    \item \textbf{Civic Education Exams \& Student Portal:} engineered .NET 8, Next.js 15, and Angular 18 exam workflows handling 700 concurrent students; operate a 3-tier SSO portal (Identity Server, Microsoft 365 OAuth) with Redis, Kafka, and MinIO.
-    \item \textbf{Student Conduct Score (DRL) \& Social Work (CTXH):} delivered dual-portal admin (Angular 18, OpenXML Excel) and mobile-first student portal (React 19, Tailwind v4, QR attendance, MinIO photo evidence), waivers, and certificate issuance.
-    \item \textbf{Faculty \& Training Management:} built role-scoped department modules, dynamic academic report builders, SQL Server index tuning, and decoupled heavy Excel export pipelines.
-    \item \textbf{Shared Central Database (.NET 10, React 19):} rolling out multi-tenant data governance with 10 unified screens (4-step Excel wizard, approval locks, Executive Cockpit), ClamAV/Defender scanning, and xUnit integration tests.
+    \item \textbf{Civic Education Exams \& Student Portal:} engineered online exam workflows (.NET 8, Next.js 15, Angular 18) handling \textasciitilde{}700 concurrent students; operate a 3-tier SSO portal (Identity Server, Microsoft 365 OAuth) with Redis, Kafka, and MinIO.
+    \item \textbf{Conduct Score (DRL) \& Social Work (CTXH):} delivered Admin suite (Angular 18, OpenXML Excel) and mobile Student Portal (React 19, Tailwind CSS v4, QR attendance, MinIO photo evidence), waivers/deferrals, and certificate issuance.
+    \item \textbf{Faculty \& Training Management:} implemented unit-level RBAC, dynamic academic report builders, SQL Server index tuning, and decoupled heavy Excel export pipelines.
+    \item \textbf{Shared Central Database (.NET 10, React 19):} architected multi-tenant governance with 10 unified screens (4-step Excel import wizard, approval/period locks, Executive Cockpit), ClamAV/Defender file scanning, and xUnit integration tests.
   \end{cvitems}}
 
 \cventry{Freelance Developer}{Freelance}{03/2023 -- Present}{Ho Chi Minh City}{%
   \begin{cvitems}
-    \item Delivered production websites, stabilized legacy codebases, and built automated Excel data pipelines eliminating manual spreadsheet workflows.
-    \item Integrated multi-agent AI engineering workflows across specification, feature delivery, automated testing, and code review.
+    \item Built production websites, maintained existing codebases, and automated data normalization and Excel reporting workflows.
+    \item Applied Multi-Agent AI workflows across specification, implementation, automated testing, and code review.
   \end{cvitems}}
-
-\cvsection{Education}
-\cventry{MSc in Information Technology}{\cvlogo Ho Chi Minh City Univ. of Industry and Trade (HUIT)}{2024 -- 2026}{}{%
-  \begin{cvitems}
-    \item Completed \textperiodcentered\ Applied Capstone \textbf{MAS-HUIT} (advisor: Dr.\ Nguyễn Hồng Vũ): multi-agent RAG assistant scoring 4.95/5 context faithfulness across 1,755 evaluation queries.
-  \end{cvitems}}
-\cventry{BSc in Information Technology}{\cvlogo Ho Chi Minh City Univ. of Industry and Trade (HUIT)}{2020 -- 2024}{}{}
 
 \cvsection{Selected Projects}
 \cventry{Multi-Agent Department AI Assistant (MAS-HUIT)}{MSc IT Capstone \textperiodcentered\ HUIT}{2026}{}{%
   \begin{cvitems}
-    \item Modular RAG with BM25 retrieval (\texttt{top\_k=3}) over 21 institutional documents (620 semantic chunks), achieving 1,738/1,755 valid answers and 4.95/5 faithfulness.
-  \end{cvitems}}
-\cventry{THM Audio DSP Plugin Suite}{Independent Product \textperiodcentered\ MTT Audio}{2026}{}{%
-  \begin{cvitems}
-    \item Four C++17 \& JUCE 8 plugins (24-band Digital EQ, Analog EQ, Enhancer, SPP-MMSE Live/HQ Noise Suppressor) shipping VST3/AU/CLAP for Windows x64 and macOS Universal.
-  \end{cvitems}}
-\cventry{Constellation \textperiodcentered\ Calm Computing Suite (Quire)}{Personal Product}{2026}{}{%
-  \begin{cvitems}
-    \item Flutter/Dart client (Web \& Android) backed by Go BFF (Chi v5, \texttt{pgx/v5}), JWT + HttpOnly refresh cookie revocation, SSE realtime sync, and PostgreSQL migrations.
+    \item Modular RAG combining BM25 retrieval (top\_k=3) across 21 policy documents (620 chunks), achieving 1,738/1,755 valid answers and \textbf{4.95/5} context faithfulness.
   \end{cvitems}}
 
-\end{paracol}
+\cventry{THM Audio DSP Plugin Suite}{MTT Audio}{2026}{}{%
+  \begin{cvitems}
+    \item \textbf{Architecture:} pure C++17 DSP kernels decoupled from JUCE 8 UI (zero-allocation, lock-free real-time audio thread), shipping VST3/AU/CLAP/Standalone with CXX\_VISIBILITY\_PRESET hidden for Windows x64 and macOS Universal.
+    \item \textit{THM Digital EQ:} 24-band parametric \& dynamic EQ (Vicanek matched biquad + Cytomic SVF), 3 phase modes (Zero/Natural/Linear), FFT Spectrum Grab/Match, M/S, and Auto-Gain.
+    \item \textit{THM Analog EQ:} Clean \& Console modes with proportional-Q narrowing by gain, Nyquist-matched curves, and \mbox{impulse-invariant} High Cut.
+    \item \textit{THM Enhancer:} 5-band crossover (LR4 SVF + AP2), per-band compression, odd-harmonic saturation (ADAA / 4x FIR), \mbox{TransientShaper}, and M/S Spread.
+    \item \textit{THM Noise Suppressor:} SPP-MMSE + DD/LSA with 256-tap cepstrum-designed minimum-phase Live FIR (zero latency) \& HQ STFT OLA, LISTEN monitor, and REMOVED meter.
+  \end{cvitems}}
+
+\cventry{Constellation \textperiodcentered\ Quire}{Personal Product}{2026}{}{%
+  \begin{cvitems}
+    \item Flutter/Dart client (Web \& Android) backed by Go BFF (Chi v5, pgx/v5), JWT + HttpOnly refresh cookie auth, SSE realtime sync, and PostgreSQL.
+  \end{cvitems}}
+
+\cvsection{Education}
+\cventry{MSc in Information Technology}{Ho Chi Minh City University of Industry and Trade (HUIT)}{2024 -- 2026}{}{%
+  \begin{cvitems}
+    \item Completed \textperiodcentered\ Applied Capstone \textbf{MAS-HUIT} (Advisor: Dr.\ Nguyễn Hồng Vũ, 4.95/5 context faithfulness).
+  \end{cvitems}}
+\cventry{BSc in Information Technology}{Ho Chi Minh City University of Industry and Trade (HUIT)}{2020 -- 2024}{}{}
+
 \end{document}
