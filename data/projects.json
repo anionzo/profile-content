@@ -312,45 +312,6 @@
     "date": "2026-11-01"
   },
   {
-    "id": "project-mas-huit",
-    "title": "Trợ lý AI Đa tác tử cho Phòng ban (MAS-HUIT)",
-    "titleEn": "Multi-Agent AI Assistant for University Departments (MAS-HUIT)",
-    "slug": "tro-ly-ai-phong-ban-mas-huit",
-    "category": "ai",
-    "description": "Hệ thống trợ lý AI ứng dụng Multi-Agent System và Modular RAG hỗ trợ tra cứu quy chế, quy trình nghiệp vụ phòng ban tại HUIT với độ bám ngữ cảnh 4,95/5.",
-    "descriptionEn": "Multi-Agent System and Modular RAG AI assistant tailored for university department regulations and administrative workflows at HUIT, scoring 4.95/5 context faithfulness.",
-    "highlights": [
-      "Đề án ứng dụng Thạc sĩ CNTT (hướng dẫn bởi TS. Nguyễn Hồng Vũ), chuyển hóa vào bài toán tra cứu thực tế phòng ban",
-      "Kiến trúc Modular RAG kết hợp truy xuất BM25 (`top_k=3`) trên kho 21 văn bản chuẩn hóa gồm 620 đoạn ngữ nghĩa",
-      "Đánh giá tự động quy mô 1.755 câu hỏi: đạt 1.738/1.755 câu trả lời hợp lệ cùng điểm bám ngữ cảnh 4,95/5"
-    ],
-    "highlightsEn": [
-      "Applied MSc IT capstone (supervised by Dr. Nguyễn Hồng Vũ) bridging multi-agent research with real administrative Q&A",
-      "Modular RAG architecture pairing BM25 retrieval (`top_k=3`) across 21 official documents indexed into 620 semantic chunks",
-      "Benchmarked on an automated 1,755-question suite achieving 1,738/1,755 valid answers and 4.95/5 context faithfulness"
-    ],
-    "longDescriptionMarkdown": "### Bối cảnh & Mục tiêu\n\nCán bộ và sinh viên thường mất nhiều thời gian đối chiếu văn bản quy chế, quy trình nội bộ rải rác ở nhiều tài liệu hành chính. **MAS-HUIT** (đề tài Đề án Thạc sĩ CNTT do TS. Nguyễn Hồng Vũ hướng dẫn) hướng đến xây dựng trợ lý AI đa tác tử có khả năng điều phối truy vấn, trích dẫn đúng nguồn văn bản và hạn chế tối đa suy diễn sai lệch.\n\n### Kiến trúc & Kết quả thực nghiệm\n\n- **Kiến trúc Modular RAG + Multi-Agent**: tách biệt các vai trò tiếp nhận ngữ cảnh, truy hồi đoạn văn bản liên quan (`BM25`, `top_k=3`) và tổng hợp câu trả lời có dẫn nguồn kiểm chứng.\n- **Kho tri thức chuẩn hóa**: xử lý và phân đoạn **21 văn bản nghiệp vụ** thành **620 đoạn tri thức** phục vụ truy xuất nhanh.\n- **Bộ đánh giá định lượng (`Evaluation Suite`)**: kiểm thử trên **1.755 câu hỏi** thuộc đợt đánh giá `20260925` đạt **1.738/1.755 câu đạt yêu cầu**, với chỉ số bám sát ngữ cảnh nguồn đạt **4,95/5**.",
-    "longDescriptionMarkdownEn": "### Context & Objective\n\nStaff and students frequently cross-reference dense administrative regulations across separate PDF and policy handbooks. **MAS-HUIT** — developed as an applied Master of IT capstone under Dr. Nguyễn Hồng Vũ — coordinates specialized AI agents to retrieve exact institutional passages and answer strictly with traceable citations.\n\n### Architecture & Verified Evaluation\n\n- **Modular RAG & Multi-Agent Pipeline**: cleanly decouples query routing, lexical/contextual passage retrieval (`BM25`, `top_k=3`), and grounded response synthesis.\n- **Curated Institutional Corpus**: ingested **21 official administrative documents** segmented into **620 retrieval chunks**.\n- **Quantitative Benchmark**: tested against **1,755 automated evaluation queries**, delivering **1,738/1,755 passing answers** and **4.95/5 context faithfulness** without hallucinated citations.",
-    "thumbnail": "/images/projects/project-3/thumb.jpg",
-    "cover": "/images/projects/project-3/cover.jpg",
-    "tags": ["ai-agents", "rag", "bm25", "python", "huit"],
-    "liveUrl": null,
-    "repoUrl": null,
-    "repoPublic": false,
-    "featured": true,
-    "role": "AI Systems & Full Stack Engineer",
-    "roleEn": "AI Systems & Full Stack Engineer",
-    "org": "HUIT · Đề án Thạc sĩ CNTT",
-    "orgEn": "HUIT · MSc IT Capstone",
-    "startDate": "2026-09",
-    "endDate": null,
-    "status": "active",
-    "accessNote": "Nghiên cứu ứng dụng · Đề án Thạc sĩ CNTT",
-    "accessNoteEn": "Applied Research · MSc IT Capstone",
-    "tech": ["Multi-Agent AI", "Modular RAG", "BM25", "Python", "Evaluation Suite"],
-    "date": "2026-09-01"
-  },
-  {
     "id": "project-thm-audio",
     "title": "Bộ Audio DSP Plugin dòng THM",
     "titleEn": "THM Audio DSP Plugin Suite",

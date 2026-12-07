@@ -33,7 +33,7 @@
     {
       "name": "AI, DSP & Công cụ",
       "items": [
-        { "name": "Multi-Agent AI / RAG", "level": 4 },
+        { "name": "Multi-Agent AI Workflows", "level": 4 },
         { "name": "C++17 / JUCE 8 (DSP)", "level": 3 },
         { "name": "Python", "level": 3 },
         { "name": "Excel Export", "level": 4 },
