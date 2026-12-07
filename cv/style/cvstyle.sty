@@ -44,9 +44,11 @@
 
 % ---------- Header đầu trang ----------
 \newcommand{\cvheader}[3]{%
-  {\cvname\fontsize{20}{23}\selectfont\color{textprimary}#1}\par\vspace{2.5pt}
-  {\cvhead\fontsize{9.8}{12.2}\selectfont\color{textmuted}#2}\par\vspace{4pt}
-  {\cvmetafont\color{textmuted}#3}\par\vspace{6.5pt}
+  {\centering
+    {\cvname\fontsize{20}{23}\selectfont\color{textprimary}#1}\par\vspace{2.5pt}%
+    {\cvhead\fontsize{9.8}{12.2}\selectfont\color{textmuted}#2}\par\vspace{4pt}%
+    {\cvmetafont\color{textmuted}#3}\par}%
+  \vspace{6.5pt}%
   {\color{ruleheader}\hrule height 0.75pt}\par\vspace{3pt}}
 
 % ---------- Tiêu đề mục ----------
