@@ -1,4 +1,4 @@
-name: Notify web repo
+name: Notify web repos
 
 on:
   push:
@@ -9,9 +9,17 @@ jobs:
     if: "!contains(github.event.head_commit.message, '[skip ci]') && github.actor != 'github-actions[bot]'"
     runs-on: ubuntu-latest
     steps:
-      - name: Repository Dispatch
+      - name: Notify profile-web
         uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.PAT_TOKEN }}
           repository: anionzo/profile-web
+          event-type: content-updated
+
+      - name: Notify profile-knowns
+        continue-on-error: true
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.PAT_TOKEN }}
+          repository: anionzo/profile-knowns
           event-type: content-updated

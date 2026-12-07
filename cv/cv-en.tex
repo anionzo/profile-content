@@ -1,0 +1,89 @@
+% One-page A4 English CV. Build: .\build-cv.ps1 -> ..\files\resume-en.pdf
+\documentclass[10pt]{article}
+\usepackage{cvstyle-en}
+
+\begin{document}
+\begin{paracol}{2}
+% ================= LEFT COLUMN =================
+\avatar{MT}
+
+\sidesection{Contact}
+\contact{\faEnvelope}{\href{mailto:anionzo.ai@gmail.com}{anionzo.ai@gmail.com}}
+\contact{\faMapMarker*}{Ho Chi Minh City, Vietnam}
+\contact{\faLinkedin}{\href{https://linkedin.com/in/anionzo}{linkedin.com/in/anionzo}}
+\contact{\faGithub}{\href{https://github.com/anionzo}{github.com/anionzo}}
+
+\sidesection{Core Skills}
+\skill{.NET 8 / .NET 10, ASP.NET Core}{0.92}
+\skill{Angular 18, React 19, Next.js 15}{0.88}
+\skill{SQL Server, Query \& Index Tuning}{0.90}
+\skill{Multi-Agent AI, Modular RAG}{0.85}
+\skill{C++17 / JUCE 8, Go, Flutter}{0.74}
+
+\sidesection{Tech \& Infra}
+\tags{%
+  \tagitem{TypeScript}
+  \tagitem{EF Core}
+  \tagitem{Tailwind v4}
+  \tagitem{PostgreSQL}
+  \tagitem{Redis}
+  \tagitem{Kafka}
+  \tagitem{MinIO}
+  \tagitem{Docker}
+  \tagitem{OpenXML}
+  \tagitem{Python}
+  \tagitem{Git/CI}
+}
+
+\sidesection{Languages}
+\skill{Vietnamese (Native)}{1.0}
+\skill{English (Technical Proficiency)}{0.78}
+
+\sidesection{Interests}
+\sidetext{\textasciitilde{}5\,km evening runs, music, reading, and learning to play the Guzheng (\textit{đàn Tranh}).}
+
+% ================= RIGHT COLUMN =================
+\switchcolumn
+\cvheader{Mai Trung Tiến}{Full Stack Developer \textperiodcentered\ anionzo}{%
+  Full Stack Software Engineer with 3.5 years of experience designing, building, and operating resilient web
+  platforms (.NET 8/10, Angular, React/Next.js, SQL Server). Currently maintaining 6 core production systems at
+  IDX HUIT alongside 4 active platform, AI, and independent product initiatives (10 real-world projects).}
+
+\cvsection{Experience}
+\cventry{Full Stack Developer}{IDX HUIT}{03/2025 -- Present}{Ho Chi Minh City}{%
+  \begin{cvitems}
+    \item \textbf{Civic Education Exams \& Student Portal:} engineered .NET 8, Next.js 15, and Angular 18 exam workflows handling 700 concurrent students; operate a 3-tier SSO portal (Identity Server, Microsoft 365 OAuth) with Redis, Kafka, and MinIO.
+    \item \textbf{Student Conduct Score (DRL) \& Social Work (CTXH):} delivered dual-portal admin (Angular 18, OpenXML Excel) and mobile-first student portal (React 19, Tailwind v4, QR attendance, MinIO photo evidence), waivers, and certificate issuance.
+    \item \textbf{Faculty \& Training Management:} built role-scoped department modules, dynamic academic report builders, SQL Server index tuning, and decoupled heavy Excel export pipelines.
+    \item \textbf{Shared Central Database (.NET 10, React 19):} rolling out multi-tenant data governance with 10 unified screens (4-step Excel wizard, approval locks, Executive Cockpit), ClamAV/Defender scanning, and xUnit integration tests.
+  \end{cvitems}}
+
+\cventry{Freelance Developer}{Freelance}{03/2023 -- Present}{Ho Chi Minh City}{%
+  \begin{cvitems}
+    \item Delivered production websites, stabilized legacy codebases, and built automated Excel data pipelines eliminating manual spreadsheet workflows.
+    \item Integrated multi-agent AI engineering workflows across specification, feature delivery, automated testing, and code review.
+  \end{cvitems}}
+
+\cvsection{Education}
+\cventry{MSc in Information Technology}{\cvlogo Ho Chi Minh City Univ. of Industry and Trade (HUIT)}{2024 -- 2026}{}{%
+  \begin{cvitems}
+    \item Completed \textperiodcentered\ Applied Capstone \textbf{MAS-HUIT} (advisor: Dr.\ Nguyễn Hồng Vũ): multi-agent RAG assistant scoring 4.95/5 context faithfulness across 1,755 evaluation queries.
+  \end{cvitems}}
+\cventry{BSc in Information Technology}{\cvlogo Ho Chi Minh City Univ. of Industry and Trade (HUIT)}{2020 -- 2024}{}{}
+
+\cvsection{Selected Projects}
+\cventry{Multi-Agent Department AI Assistant (MAS-HUIT)}{MSc IT Capstone \textperiodcentered\ HUIT}{2026}{}{%
+  \begin{cvitems}
+    \item Modular RAG with BM25 retrieval (\texttt{top\_k=3}) over 21 institutional documents (620 semantic chunks), achieving 1,738/1,755 valid answers and 4.95/5 faithfulness.
+  \end{cvitems}}
+\cventry{THM Audio DSP Plugin Suite}{Independent Product \textperiodcentered\ MTT Audio}{2026}{}{%
+  \begin{cvitems}
+    \item Four C++17 \& JUCE 8 plugins (24-band Digital EQ, Analog EQ, Enhancer, SPP-MMSE Live/HQ Noise Suppressor) shipping VST3/AU/CLAP for Windows x64 and macOS Universal.
+  \end{cvitems}}
+\cventry{Constellation \textperiodcentered\ Calm Computing Suite (Quire)}{Personal Product}{2026}{}{%
+  \begin{cvitems}
+    \item Flutter/Dart client (Web \& Android) backed by Go BFF (Chi v5, \texttt{pgx/v5}), JWT + HttpOnly refresh cookie revocation, SSE realtime sync, and PostgreSQL migrations.
+  \end{cvitems}}
+
+\end{paracol}
+\end{document}

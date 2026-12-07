@@ -7,21 +7,21 @@
     "endDate": null,
     "location": "TP. Hồ Chí Minh",
     "locationEn": "Ho Chi Minh City",
-    "description": "Cùng anh em ở IDX HUIT liên tục xây dựng phần mềm mới và chăm sóc các hệ thống cốt lõi của trường: cổng thông tin sinh viên, quản lý đào tạo, lịch học thi và phân hệ điều hành khoa. Mình gắn bó với viện từ lúc còn đi học đại học đến tận bây giờ.",
-    "descriptionEn": "Working with the IDX HUIT team to continuously build new software and care for the university's core systems: student portal, training operations, course scheduling, and faculty management. I've been with the institute since my undergrad days and continue to this day.",
+    "description": "Phát triển mới và vận hành 6 hệ thống nghiệp vụ cốt lõi đang chạy thật tại Trường Đại học Công Thương TP. HCM (Sinh hoạt Công dân, Cổng Thông tin Sinh viên, Điểm Rèn luyện, Công tác Xã hội, Quản lý Khoa, Quản lý Đào tạo) và triển khai nền tảng Cơ sở Dữ liệu Dùng chung trên .NET 10 & React 19.",
+    "descriptionEn": "Building and operating 6 core production platforms at IDX HUIT (Civic Education exams, Student Portal, Student Conduct Score, Social Work, Faculty Management, and Training Operations) alongside rolling out the HUIT Shared Central Database on .NET 10 & React 19.",
     "highlights": [
-      "Xây dựng và bảo trì các hệ thống mới lẫn cũ bằng ASP.NET Core .NET 8, phục vụ các luồng sinh viên, thi cử, phân quyền và dữ liệu trường",
-      "Tối ưu truy vấn SQL Server, cấu trúc index và phân trang để các màn hình tra cứu, báo cáo đông người dùng không bị chậm",
-      "Phát triển các module báo cáo động, cho phép thầy cô chủ động cấu hình cột, lọc dữ liệu theo khoa và xuất file Excel tiện lợi",
-      "Làm giao diện với Angular và Next.js, chăm chút form nhập liệu và cảm giác gõ phím sao cho người dùng mỗi ngày đỡ mỏi"
+      "Thiết kế, phát triển và vận hành API ASP.NET Core .NET 8/10 cùng phân quyền cho 6 hệ thống lõi (bao gồm thi SHCD 700 sinh viên đồng thời và Cổng Thông tin Sinh viên 3 tầng SSO)",
+      "Xây dựng trọn gói phân hệ Quản lý Điểm Rèn luyện & Công tác Xã hội trên Angular 18, React 19, SQL Server, MinIO và OpenXML Excel, hỗ trợ điểm danh mã QR di động và nộp ảnh minh chứng",
+      "Tối ưu truy vấn SQL Server, tái cấu trúc chỉ mục, tách luồng xuất Excel dung lượng lớn và xây dựng module báo cáo động cho khối Quản lý Đào tạo & Khoa",
+      "Triển khai nền tảng Cơ sở Dữ liệu Dùng chung đa thuê (.NET 10, React 19, Ant Design) với Wizard nhập Excel 4 bước, duyệt/chốt kỳ báo cáo và quét mã độc tệp tải lên"
     ],
     "highlightsEn": [
-      "Build and maintain new and existing systems using ASP.NET Core .NET 8 for student workflows, exams, permissions, and campus data",
-      "Tune SQL Server queries, indexes, and pagination so high-traffic search and report screens stay fast and responsive",
-      "Develop dynamic reporting modules that let faculty select custom columns, filter by department, and export clean Excel files",
-      "Build Angular and Next.js interfaces, taking care of form states and typing comfort for daily university users"
+      "Designed, built, and maintained ASP.NET Core .NET 8/10 APIs and role security across 6 production systems (including 700-concurrent Civic Education exams and a 3-tier SSO Student Portal)",
+      "Delivered end-to-end Student Conduct Score (DRL) and Social Work (CTXH) platforms on Angular 18, React 19, SQL Server, MinIO, and OpenXML Excel with mobile QR attendance and evidence uploads",
+      "Tuned SQL Server queries and indexes, decoupled heavy Excel export pipelines, and built dynamic report builders for Training and Faculty management",
+      "Rolling out the multi-tenant Shared Central Database (.NET 10, React 19, Ant Design) featuring a 4-step Excel ingestion wizard, approval locks, and upload malware scanning"
     ],
-    "tech": [".NET 8", "ASP.NET Core", "Angular", "Next.js", "SQL Server"]
+    "tech": [".NET 8 / .NET 10", "ASP.NET Core", "Angular 18", "React 19 / Next.js", "SQL Server", "MinIO"]
   },
   {
     "id": "exp-freelance",
@@ -31,19 +31,19 @@
     "endDate": null,
     "location": "TP. Hồ Chí Minh",
     "locationEn": "Ho Chi Minh City",
-    "description": "Làm việc tự do từ thời sinh viên đến giờ: nhận dựng web cho khách, bảo trì các hệ thống có sẵn, viết tool xử lý số liệu hoặc tự build mấy ý tưởng nhỏ. Đủ thứ việc lặt vặt giúp mình quen với việc code cái gì là người ta dùng được cái đó.",
-    "descriptionEn": "Freelancing from my student days to the present: building client websites, maintaining existing systems, writing data automation scripts, and tinkering with personal ideas. Hands-on variety that taught me to build software people can actually use.",
+    "description": "Triển khai giải pháp web theo yêu cầu, tiếp quản bảo trì các hệ thống sẵn có, xây dựng công cụ tự động hóa xử lý dữ liệu và ứng dụng quy trình AI Agent vào phát triển sản phẩm.",
+    "descriptionEn": "Delivering tailored web applications, maintaining existing production codebases, building data/Excel automation tools, and integrating AI agent workflows into product delivery.",
     "highlights": [
-      "Thiết kế và dựng web, landing page hoàn chỉnh, bàn giao kèm hướng dẫn để khách tự cập nhật nội dung dễ dàng",
-      "Tiếp quản, đọc hiểu và sửa lỗi các hệ thống cũ người khác để lại — rèn tính cẩn thận trước khi chạm vào code đang chạy",
-      "Viết các script, tool tự động hóa xử lý dữ liệu và Excel giúp tiết kiệm thời gian cho công việc thực tế",
-      "Tự tìm tòi, ứng dụng công nghệ mới và các mô hình AI để thử nghiệm giải quyết vấn đề đời sống"
+      "Thiết kế và hoàn thiện website, landing page tối ưu hiệu năng, bàn giao kèm tài liệu hướng dẫn để đội ngũ vận hành chủ động cập nhật nội dung",
+      "Tiếp quản, phân tích và khắc phục sự cố trên các mã nguồn sẵn có — giữ nguyên độ ổn định của dịch vụ đang chạy khi nâng cấp tính năng",
+      "Phát triển công cụ tự động hóa chuẩn hóa dữ liệu và tổng hợp báo cáo Excel, giảm thao tác thủ công lặp lại cho khách hàng",
+      "Nghiên cứu và áp dụng quy trình phối hợp nhiều AI Agent trong thiết kế giao diện, sinh mã, kiểm thử và rà soát chất lượng thay đổi"
     ],
     "highlightsEn": [
-      "Built full websites and landing pages, delivered with straightforward guides so owners could edit content easily",
-      "Maintained legacy codebases and fixed bugs — learned to read carefully before changing running software",
-      "Wrote automation scripts and Excel tools to save time on routine data tasks",
-      "Explored new web technologies and AI models to experiment with solving everyday problems"
+      "Built responsive websites and product landing pages with clear handoff documentation for straightforward content management",
+      "Inherited, audited, and stabilized legacy codebases while shipping targeted fixes and feature upgrades without regression",
+      "Developed data-cleaning and Excel reporting automation tools that eliminated repetitive manual spreadsheet workflows",
+      "Applied multi-agent AI workflows across prototyping, feature implementation, diff review, and verification"
     ],
     "tech": [".NET", "SQL Server", "HTML/CSS", "JavaScript"]
   }

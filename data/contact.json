@@ -5,48 +5,48 @@
   "showContactForm": false,
   "preferredContact": "email",
   "provider": null,
-  "hello": "Chào. Mình là Tiến — người viết những trang kia. Nếu bạn đã đọc tới đây thì khỏi kính gửi, khỏi formal. Cứ viết như đang nhắn một người đang ngồi làm việc.",
-  "helloEn": "Hi. I'm Tiến — I wrote the rest of this site. Skip the formal greeting. Write like you're messaging someone already at their desk.",
+  "hello": "Xin chào, mình là Tiến. Nếu bạn cần trao đổi về dự án phần mềm, bài toán hiệu năng hoặc cơ hội hợp tác, vui lòng nhắn trực tiếp qua biểu mẫu hoặc email bên dưới.",
+  "helloEn": "Hi, I'm Tiến. If you'd like to discuss a software project, performance bottleneck, or collaboration opportunity, feel free to send a direct note via the form or email below.",
   "paragraphs": [
-    "Ban ngày mình code và bảo trì các chức năng trên những hệ thống khác nhau, hoặc triển khai một project mới. Tối và cuối tuần mình đọc mail chậm hơn, nhưng mình vẫn đọc. Mail là chỗ mình trả lời tử tế nhất.",
-    "Bạn có thể viết vì muốn làm việc cùng, vì kẹt một chỗ kỹ thuật, vì thấy theme trên site này hơi lố, hoặc chỉ vì muốn chào. Tất cả đều được. Việc thật sự gấp thì gọi. Code, issue, pull request thì GitHub. LinkedIn nếu bạn quen trang trọng hơn. Đừng nhắn mấy mạng cùng lúc — mình sẽ lạc, rồi trả lời trễ hơn cả khi bạn chỉ gửi một thư.",
-    "Mail hữu ích thường có ba thứ: bạn đang làm gì, bạn cần mình làm gì, và hạn. Không cần dài. Cũng đừng ngắn đến mức mình phải hỏi lại từ đầu. Đính kèm ngữ cảnh cũng được, miễn đừng gửi một file không lời."
+    "Trong giờ hành chính mình tập trung phát triển và vận hành các hệ thống tại IDX HUIT. Buổi tối và cuối tuần mình vẫn kiểm tra hộp thư đều đặn — email là kênh giúp mình đọc kỹ ngữ cảnh và phản hồi đầy đủ nhất.",
+    "Bạn có thể liên hệ để bàn về phát triển sản phẩm web mới, bảo trì nâng cấp hệ thống sẵn có, tối ưu SQL Server hay giải pháp tự động hóa dữ liệu. Với mã nguồn, issue hoặc pull request, hãy mở trực tiếp trên GitHub; còn với trao đổi tuyển dụng trang trọng hơn, LinkedIn là lựa chọn phù hợp. Vui lòng giữ cuộc hội thoại trên một kênh duy nhất để mạch trao đổi luôn liền mạch.",
+    "Một email hiệu quả chỉ cần nêu ngắn gọn ba điểm: bối cảnh hệ thống hoặc sản phẩm hiện tại, phần công việc bạn cần phối hợp, và mốc thời gian dự kiến. Bạn có thể đính kèm tài liệu hoặc ghi chú liên quan để mình nắm nhanh bài toán ngay từ đầu."
   ],
   "paragraphsEn": [
-    "Weekdays I code and maintain features across different systems, or ship a new project. Nights and weekends I read mail more slowly, but I still read. Email is where I answer properly.",
-    "You can write because you want to work together, because you're stuck on something technical, because a theme on this site is a bit much, or just to say hello. All of that is fine. Call if it really can't wait. GitHub for code, issues, pull requests. LinkedIn if you prefer to start a little formal. Please don't ping several networks at once — I'll lose the thread, then answer later than if you'd sent one note.",
-    "A useful mail usually has three things: what you're doing, what you need from me, and when. It doesn't have to be long. Don't make it so short I have to ask everything again. Attach context if you want — just don't send a file with no words."
+    "During weekday business hours I focus on building and maintaining production systems at IDX HUIT. I review email regularly in the evenings and weekends — email remains the best channel for thoughtful, thorough replies.",
+    "Feel free to reach out regarding new web builds, maintaining or modernizing existing systems, SQL Server tuning, or workflow automation. Use GitHub for code, issues, and pull requests, or LinkedIn for formal introductions. Keeping the conversation in one thread helps ensure nothing gets lost.",
+    "The most helpful message covers three quick points: what you are building, where you need engineering support, and your target timeline. Attaching relevant context or specifications up front lets us move straight to practical next steps."
   ],
-  "openLong": "Mình vẫn nhận các công việc phù hợp: cả backend lẫn frontend, từ phát triển sản phẩm đến nghiên cứu công nghệ mới, không gò bó ngôn ngữ hay framework cụ thể — quan trọng là giải quyết đúng bài toán. Ở Sài Gòn, múi giờ Asia/Ho_Chi_Minh. Việc không khớp mình sẽ nói thẳng, không vòng.",
-  "openLongEn": "I'm open to suitable opportunities: across backend and frontend, from shipping products to researching new tech stacks, without being tied to specific languages or frameworks — what matters is solving the real problem. In Saigon, Asia/Ho_Chi_Minh. If it isn't a fit I'll say so, without a lap around the building.",
+  "openLong": "Mình cởi mở với các cơ hội phù hợp ở cả Backend lẫn Frontend — từ xây dựng ứng dụng mới, cải thiện hiệu năng hệ thống đang chạy đến tích hợp quy trình AI Agent vào thực tế sản phẩm. Công nghệ chỉ là công cụ giải quyết bài toán; mình làm việc theo múi giờ Asia/Ho_Chi_Minh và luôn trao đổi thẳng thắn ngay từ đầu về mức độ phù hợp.",
+  "openLongEn": "I remain open to suitable opportunities across Backend and Frontend — from greenfield web applications and system optimization to practical multi-agent AI workflows. Tooling serves the problem; operating in Asia/Ho_Chi_Minh time, I value direct, transparent communication about fit from the start.",
   "labels": {
-    "email": "Mail",
-    "emailEn": "Mail",
-    "phone": "Máy",
+    "email": "Email",
+    "emailEn": "Email",
+    "phone": "Điện thoại",
     "phoneEn": "Phone",
-    "cv": "CV",
-    "cvEn": "CV",
-    "cvValue": "Tải bản PDF",
-    "cvValueEn": "Download the PDF",
-    "place": "Chỗ",
-    "placeEn": "Place"
+    "cv": "Hồ sơ (CV)",
+    "cvEn": "Resume (CV)",
+    "cvValue": "Tải CV (PDF)",
+    "cvValueEn": "Download PDF",
+    "place": "Khu vực",
+    "placeEn": "Location"
   },
   "hints": {
-    "email": "Chỗ mình đọc kỹ nhất. Cứ gửi.",
-    "emailEn": "Where I actually read. Just send it.",
-    "phone": "Khi việc thật sự không chờ được",
-    "phoneEn": "When it really cannot wait",
-    "github": "Issue, PR, code. Không cần lịch sự vòng vo.",
-    "githubEn": "Issues, PRs, code. No need to dress it up.",
-    "linkedin": "Nếu bạn thích bắt đầu trang trọng hơn một chút",
-    "linkedinEn": "If you'd rather start a little more formally",
-    "cv": "Cùng sự thật với trang này, không thêu thêm",
-    "cvEn": "The same facts as this site, nothing extra sewn on",
-    "place": "Không họp lúc 2 giờ sáng",
-    "placeEn": "No meetings at 2 a.m."
+    "email": "Kênh chính thức để đọc kỹ ngữ cảnh và phản hồi đầy đủ.",
+    "emailEn": "Primary channel for detailed context and thoughtful replies.",
+    "phone": "Dành cho các đầu việc khẩn cấp đã hẹn trước.",
+    "phoneEn": "Reserved for scheduled urgent discussions.",
+    "github": "Mã nguồn, issue và pull request.",
+    "githubEn": "Code, issues, and pull requests.",
+    "linkedin": "Hồ sơ nghề nghiệp và kết nối trang trọng.",
+    "linkedinEn": "Professional profile and formal outreach.",
+    "cv": "Thông tin đồng bộ hoàn toàn với nội dung trên trang hồ sơ.",
+    "cvEn": "Consistent with every fact presented on this portfolio.",
+    "place": "Làm việc theo giờ Việt Nam (GMT+7).",
+    "placeEn": "Working in Vietnam standard hours (GMT+7)."
   },
-  "sign": "Cảm ơn đã đọc tới đây. Cứ gửi.",
-  "signEn": "Thanks for reading this far. Just send it.",
-  "handleNote": "Phần lớn các mạng mình để anionzo. Mấy icon trên đây trỏ thẳng, khỏi phải hỏi acc kia có phải mình không.",
-  "handleNoteEn": "Most of my networks are anionzo. The icons here point straight there, so nobody has to ask if that other account is me."
+  "sign": "Cảm ơn bạn đã dành thời gian xem hồ sơ. Rất mong được kết nối và trao đổi.",
+  "signEn": "Thank you for taking the time to review my profile. Looking forward to connecting.",
+  "handleNote": "Hầu hết các nền tảng mình sử dụng chung định danh anionzo. Các liên kết dưới đây trỏ trực tiếp tới tài khoản chính thức.",
+  "handleNoteEn": "Most platforms share the unified handle anionzo. The links below point directly to my verified profiles."
 }

@@ -1,0 +1,8 @@
+{
+  "name": "profile-content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs"
+  }
+}

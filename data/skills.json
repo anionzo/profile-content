@@ -1,38 +1,43 @@
 {
   "categories": [
     {
-      "name": "Backend",
+      "name": "Backend & API",
       "items": [
-        { "name": ".NET 8", "level": 4 },
+        { "name": ".NET 8 / .NET 10", "level": 4 },
         { "name": "ASP.NET Core", "level": 4 },
         { "name": "RESTful API", "level": 4 },
-        { "name": "Entity Framework Core", "level": 3 }
+        { "name": "Entity Framework Core", "level": 3 },
+        { "name": "Go (Chi)", "level": 3 }
       ]
     },
     {
-      "name": "Frontend",
+      "name": "Frontend & Mobile",
       "items": [
-        { "name": "Angular", "level": 4 },
-        { "name": "Next.js", "level": 3 },
+        { "name": "Angular 18", "level": 4 },
+        { "name": "Next.js 15 / React 19", "level": 4 },
         { "name": "TypeScript", "level": 4 },
-        { "name": "HTML/CSS", "level": 4 }
+        { "name": "Flutter / Dart", "level": 3 },
+        { "name": "HTML/CSS & Tailwind", "level": 4 }
       ]
     },
     {
-      "name": "Database",
+      "name": "Data & Hạ tầng",
       "items": [
         { "name": "SQL Server", "level": 4 },
-        { "name": "Query optimization", "level": 3 },
-        { "name": "Stored procedure", "level": 3 }
+        { "name": "Query & Index Tuning", "level": 4 },
+        { "name": "PostgreSQL", "level": 3 },
+        { "name": "Redis / Kafka / MinIO", "level": 3 },
+        { "name": "Docker", "level": 3 }
       ]
     },
     {
-      "name": "Công cụ",
+      "name": "AI, DSP & Công cụ",
       "items": [
-        { "name": "Git", "level": 4 },
-        { "name": "Swagger / Postman", "level": 4 },
-        { "name": "Excel export", "level": 4 },
-        { "name": "Agile/Scrum", "level": 3 }
+        { "name": "Multi-Agent AI / RAG", "level": 4 },
+        { "name": "C++17 / JUCE 8 (DSP)", "level": 3 },
+        { "name": "Python", "level": 3 },
+        { "name": "Excel Export", "level": 4 },
+        { "name": "Git · CI/CD", "level": 4 }
       ]
     }
   ]
