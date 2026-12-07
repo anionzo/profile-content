@@ -7,17 +7,17 @@
     "endDate": null,
     "location": "TP. Hồ Chí Minh",
     "locationEn": "Ho Chi Minh City",
-    "description": "Phát triển mới và vận hành 6 hệ thống nghiệp vụ cốt lõi đang chạy thật tại Trường Đại học Công Thương TP. HCM (Sinh hoạt Công dân, Cổng Thông tin Sinh viên, Điểm Rèn luyện, Công tác Xã hội, Quản lý Khoa, Quản lý Đào tạo) và triển khai nền tảng Cơ sở Dữ liệu Dùng chung trên .NET 10 & React 19.",
-    "descriptionEn": "Building and operating 6 core production platforms at IDX HUIT (Civic Education exams, Student Portal, Student Conduct Score, Social Work, Faculty Management, and Training Operations) alongside rolling out the HUIT Shared Central Database on .NET 10 & React 19.",
+    "description": "Phát triển mới và vận hành 7 hệ thống nghiệp vụ cốt lõi đang chạy thật tại Trường Đại học Công Thương TP. HCM (Sinh hoạt Công dân, Cổng Thông tin Sinh viên, Quản lý Điểm Rèn luyện, Quản lý Điểm Công tác Xã hội, Cổng Công tác Sinh viên, Quản lý Khoa, Quản lý Đào tạo) và triển khai nền tảng Cơ sở Dữ liệu Dùng chung trên .NET 10 & React 19.",
+    "descriptionEn": "Building and operating 7 core production platforms at IDX HUIT (Civic Education, Student Portal, Conduct Score Management, Social Work Score Management, Student Affairs Portal, Faculty Management, and Training Operations) alongside rolling out the HUIT Shared Central Database on .NET 10 & React 19.",
     "highlights": [
-      "Thiết kế, phát triển và vận hành API ASP.NET Core .NET 8/10 cùng phân quyền cho 6 hệ thống lõi (bao gồm thi SHCD 700 sinh viên đồng thời và Cổng Thông tin Sinh viên 3 tầng SSO)",
-      "Xây dựng trọn gói phân hệ Quản lý Điểm Rèn luyện & Công tác Xã hội trên Angular 18, React 19, SQL Server, MinIO và OpenXML Excel, hỗ trợ điểm danh mã QR di động và nộp ảnh minh chứng",
+      "Thiết kế, phát triển và vận hành API ASP.NET Core .NET 8/10 cùng phân quyền cho 7 hệ thống lõi (bao gồm thi SHCD 700 sinh viên đồng thời và Cổng Thông tin Sinh viên 3 tầng SSO)",
+      "Xây dựng trọn gói bộ 3 hệ thống Quản lý Điểm Rèn luyện, Quản lý Điểm Công tác Xã hội (Angular 18, OpenXML Excel, worker tổng hợp điểm) và Web CTSV cho sinh viên (React 19, Tailwind CSS v4, điểm danh QR di động, nộp ảnh minh chứng MinIO)",
       "Tối ưu truy vấn SQL Server, tái cấu trúc chỉ mục, tách luồng xuất Excel dung lượng lớn và xây dựng module báo cáo động cho khối Quản lý Đào tạo & Khoa",
       "Triển khai nền tảng Cơ sở Dữ liệu Dùng chung đa thuê (.NET 10, React 19, Ant Design) với Wizard nhập Excel 4 bước, duyệt/chốt kỳ báo cáo và quét mã độc tệp tải lên"
     ],
     "highlightsEn": [
-      "Designed, built, and maintained ASP.NET Core .NET 8/10 APIs and role security across 6 production systems (including 700-concurrent Civic Education exams and a 3-tier SSO Student Portal)",
-      "Delivered end-to-end Student Conduct Score (DRL) and Social Work (CTXH) platforms on Angular 18, React 19, SQL Server, MinIO, and OpenXML Excel with mobile QR attendance and evidence uploads",
+      "Designed, built, and maintained ASP.NET Core .NET 8/10 APIs and role security across 7 production systems (including 700-concurrent Civic Education exams and a 3-tier SSO Student Portal)",
+      "Delivered the 3-system Conduct Score Management, Social Work Score Management (Angular 18, OpenXML Excel, background aggregation workers), and Student Affairs Web Portal suite (React 19, Tailwind CSS v4, mobile QR check-in, MinIO evidence uploads)",
       "Tuned SQL Server queries and indexes, decoupled heavy Excel export pipelines, and built dynamic report builders for Training and Faculty management",
       "Rolling out the multi-tenant Shared Central Database (.NET 10, React 19, Ant Design) featuring a 4-step Excel ingestion wizard, approval locks, and upload malware scanning"
     ],
