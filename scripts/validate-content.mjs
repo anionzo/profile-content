@@ -93,6 +93,9 @@ if (profile) {
     fail(`profile.json theme không hợp lệ: ${profile.theme}`);
   }
   assertPublicAsset(profile.avatar, "profile.avatar");
+  if (profile.avatarDark) {
+    assertPublicAsset(profile.avatarDark, "profile.avatarDark");
+  }
   assertPublicAsset(profile.resumeUrl, "profile.resumeUrl");
 }
 
