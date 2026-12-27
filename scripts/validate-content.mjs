@@ -153,11 +153,32 @@ if (!Array.isArray(projects) || projects.length === 0) {
       fail(`projects.json mục ${p.id} có status không hợp lệ: ${p.status}`);
     }
 
-    if (p.repoPublic !== false) {
-      fail(`projects.json mục ${p.id} phải giữ repoPublic: false`);
+    if (p.category === "huit") {
+      if (p.repoPublic !== false) {
+        fail(`projects.json mục nội bộ HUIT (${p.id}) phải giữ repoPublic: false`);
+      }
+      if (p.repoUrl !== null && p.repoUrl !== undefined) {
+        fail(`projects.json mục nội bộ HUIT (${p.id}) phải giữ repoUrl: null`);
+      }
+      if (p.liveUrl !== null && p.liveUrl !== undefined) {
+        fail(`projects.json mục nội bộ HUIT (${p.id}) phải giữ liveUrl: null`);
+      }
+    } else if (p.repoPublic === true) {
+      if (typeof p.repoUrl !== "string" || !/^https:\/\/github\.com\//.test(p.repoUrl)) {
+        fail(`projects.json mục công khai (${p.id}) phải có repoUrl GitHub hợp lệ`);
+      }
+    } else if (p.repoPublic === false) {
+      if (p.repoUrl !== null && p.repoUrl !== undefined) {
+        fail(`projects.json mục private (${p.id}) phải giữ repoUrl: null`);
+      }
+    } else {
+      fail(`projects.json mục ${p.id} phải khai báo repoPublic kiểu boolean`);
     }
-    if (p.repoUrl !== null && p.repoUrl !== undefined) {
-      fail(`projects.json mục ${p.id} phải giữ repoUrl: null`);
+
+    if (p.liveUrl !== null && p.liveUrl !== undefined) {
+      if (typeof p.liveUrl !== "string" || !/^https?:\/\//.test(p.liveUrl)) {
+        fail(`projects.json mục ${p.id} có liveUrl không hợp lệ: ${p.liveUrl}`);
+      }
     }
 
     assertPublicAsset(p.thumbnail, `project ${p.id} thumbnail`);

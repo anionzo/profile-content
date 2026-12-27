@@ -388,5 +388,83 @@
     "accessNoteEn": "Independent Product · Active Build",
     "tech": ["Flutter", "Dart", "Go", "Chi v5", "PostgreSQL", "SSE"],
     "date": "2026-10-15"
+  },
+  {
+    "id": "project-pixel-1000-games",
+    "title": "PIXEL 1000 — Kho 1.000 Game Pixel Offline",
+    "titleEn": "PIXEL 1000 — Offline 1,000-in-1 Pixel Console",
+    "slug": "pixel-1000-games",
+    "category": "product",
+    "description": "Máy chơi game retro trên trình duyệt gồm 1.000 mini-game pixel chơi thật (25 core engine × 40 biến thể), đồ họa HTML5 Canvas 320×240, âm thanh chiptune 8-bit Web Audio và PWA chạy 100% offline không CDN ngoài.",
+    "descriptionEn": "Browser-based retro handheld console packing 1,000 playable pixel mini-games (25 core engines × 40 seeded variants), 320×240 HTML5 Canvas graphics, procedural 8-bit Web Audio chiptune, and a zero-CDN 100% offline PWA.",
+    "highlights": [
+      "25 core pixel engine trải đủ 5 nhóm Arcade, Phản xạ, Giải đố, Chiến thuật và Phiêu lưu; nhân 40 biến thể có luật chơi, tốc độ, bố cục, bảng màu và seed riêng tạo ra 1.000 game chơi thật (#0001–#1000)",
+      "Không gọi font hay tài nguyên mạng ngoài: toàn bộ bitmap font, sprite 320×240, hiệu ứng CRT scanline và chiptune 8-bit sinh trực tiếp bằng HTML5 Canvas 2D + Web Audio API; có bộ Vitest smoke test kiểm chứng đủ 1.000 game",
+      "Plugin Vite tự băm SHA-256 bundle để cập nhật Service Worker precache cho trải nghiệm offline hoàn toàn, đóng gói multi-stage Docker/Nginx và triển khai trực tiếp tại game.anionzo.dev"
+    ],
+    "highlightsEn": [
+      "25 core pixel engines across Arcade, Reflex, Puzzle, Strategy, and Adventure multiplied by 40 seeded variants with distinct rules, pacing, layouts, and palettes for 1,000 real playable games (#0001–#1000)",
+      "Zero external fonts or CDN assets: bitmap fonts, 320×240 pixel sprites, toggleable CRT scanlines, and 8-bit chiptune audio are synthesized via HTML5 Canvas 2D + Web Audio API, verified by a Vitest 1,000-game smoke test suite",
+      "Custom Vite build plugin hashes output assets into a Service Worker precache manifest for true offline PWA play, packaged in multi-stage Docker/Nginx and live at game.anionzo.dev"
+    ],
+    "longDescriptionMarkdown": "### Ý tưởng & Mục tiêu\n\n**PIXEL 1000** tái hiện cảm giác chiếc máy băng cổ điển *1000-in-1* ngay trên trình duyệt desktop và di động, nhưng với yêu cầu nghiêm túc về kỹ thuật: **1.000 tựa game đều chơi được thật**, tải cực nhanh, không phụ thuộc CDN hay API bên ngoài và hoạt động 100% khi mất mạng.\n\n### Kiến trúc & Điểm nhấn kỹ thuật\n\n- **25 Core Engines × 40 Biến thể (`TypeScript`, `HTML5 Canvas 2D`)**: chia đều 5 nhóm *Arcade* (Rắn Săn Mồi, Phá Gạch, Bắn Tàu, Né Đạn, Mê Cung), *Phản xạ* (Đua Xe, Chim Bay, Khủng Long, Ếch Qua Đường, Đập Chuột), *Giải đố* (Xếp Gạch, 2048, Dò Mìn, Lật Hình, Tắt Đèn), *Chiến thuật* (Nối 3, Bóng Bàn AI, Thủ Thành, Nối 4, Nhớ Nhịp Đèn) và *Phiêu lưu* (Hầm Ngục, Nhảy Bệ, Đấu Xe Tăng, Câu Cá, Thiên Thạch). Mỗi biến thể mang seed, luật phụ, tốc độ và bảng màu riêng.\n- **Đồ họa & Âm thanh thuần code (`Web Audio API`)**: toàn bộ bitmap font, sprite trên khung `320×240` logical, 16 bảng màu retro, hiệu ứng CRT scanline và âm thanh chiptune 8-bit đều sinh trực tiếp bằng code; hỗ trợ cả bàn phím lẫn D-Pad cảm ứng.\n- **PWA Offline & Kiểm thử (`Vite 6`, `Vitest`, `Docker`)**: plugin Vite tự động quét `dist/` và băm SHA-256 để ghi `CACHE_VERSION` cùng danh sách `PRECACHE_URLS` vào `sw.js`, bảo đảm mọi kỷ lục (`HI`), game yêu thích và lịch sử chơi lưu gọn trong `localStorage`. Toàn bộ 1.000 game được kiểm chứng tự động qua `vitest`, mở mã nguồn tại `trungtien-org/pixel-1000-games` và chạy live trên `game.anionzo.dev`.",
+    "longDescriptionMarkdownEn": "### Concept & Engineering Goal\n\n**PIXEL 1000** reimagines the nostalgic *1000-in-1* cartridge console for modern desktop and mobile browsers with strict engineering constraints: **all 1,000 entries must be genuinely playable**, load instantaneously with zero external CDNs, and run 100% offline.\n\n### Architecture & Technical Highlights\n\n- **25 Core Engines × 40 Seeded Variants (`TypeScript`, `HTML5 Canvas 2D`)**: spans 5 genres — *Arcade* (Snake, Brick Breaker, Space Shooter, Dodger, Chomp Maze), *Reflex* (Retro Racer, Flappy Pixel, Dino Runner, Frogger, Whack Pixel), *Puzzle* (Tetromino, 2048, Minesweeper, Memory Match, Lights Out), *Strategy* (Match-Three, Pong AI, Tower Defense, Connect Four, Simon Pulse), and *Adventure* (Dungeon Crawl, Platform Jump, Tank Arena, Fishing Timing, Asteroids) — each parameterized with distinct rules, layouts, speeds, and seeds.\n- **100% Procedural Graphics & Sound (`Web Audio API`)**: renders bitmap fonts, `320×240` logical sprites, 16 retro palettes, toggleable CRT scanlines, and synthesized 8-bit chiptune audio directly in code, with full keyboard and virtual D-Pad touch controls.\n- **Offline-First PWA & Smoke Testing (`Vite 6`, `Vitest`, `Docker`)**: a custom Vite plugin hashes the `dist/` bundle with SHA-256 to inject `CACHE_VERSION` and `PRECACHE_URLS` into `sw.js`, persisting high scores, favorites, and play history in `localStorage`. Verified by a 1,000-game `vitest` smoke suite, open-sourced at `trungtien-org/pixel-1000-games`, and deployed live at `game.anionzo.dev`.",
+    "thumbnail": "/images/projects/project-3/thumb.jpg",
+    "cover": "/images/projects/project-3/cover.jpg",
+    "tags": ["typescript", "vite", "canvas", "pwa", "gamedev", "docker"],
+    "liveUrl": "https://game.anionzo.dev",
+    "repoUrl": "https://github.com/trungtien-org/pixel-1000-games",
+    "repoPublic": true,
+    "featured": true,
+    "role": "Creator & Frontend Engineer",
+    "roleEn": "Creator & Frontend Engineer",
+    "org": "Mã nguồn mở · trungtien-org",
+    "orgEn": "Open Source · trungtien-org",
+    "startDate": "2026-12",
+    "endDate": null,
+    "status": "maintained",
+    "accessNote": "Chơi trực tiếp · Mã nguồn mở",
+    "accessNoteEn": "Play Live · Open Source",
+    "tech": ["TypeScript", "Vite 6", "HTML5 Canvas 2D", "Web Audio API", "PWA", "Vitest", "Docker"],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "project-slp-toolkit",
+    "title": "SLP Toolkit — Bộ Điều phối Multi-Agent & Open Skills",
+    "titleEn": "SLP Toolkit — Multi-Agent Orchestrator & Open Skills",
+    "slug": "slp-toolkit",
+    "category": "ai",
+    "description": "Bộ công cụ mã nguồn mở đa nền tảng (Windows / macOS / Linux) điều phối nhiều AI coding agent theo mô hình Supervisor–Lead–Peer trên Paseo, kèm 4 Agent Skill chuẩn mở và Cloudflare Event-Bridge $0.",
+    "descriptionEn": "Cross-platform open-source toolkit (Windows / macOS / Linux) orchestrating multiple AI coding agents via a Supervisor–Lead–Peer workflow on Paseo, bundled with 4 open Agent Skills and a $0 Cloudflare Event-Bridge.",
+    "highlights": [
+      "Điều phối đồng thời nhiều provider (Antigravity, Claude Code, Codex, OpenCode, Grok, Pi…) bằng `slp.ps1` và `slp.sh`, đổi model linh hoạt theo từng vai trò Lead / Peer / Supervisor hoặc từng project",
+      "Đóng gói 4 Agent Skill chuẩn mở (`.agents/skills/`): 2 skill học thuật, skill thiết kế & kiểm chứng Statecharts/Invariants cho tác vụ rủi ro cao và skill bàn giao ngữ cảnh `slp-handoff`",
+      "Cầu nối sự kiện miễn phí (`bridge/`) trên Cloudflare Worker + D1 SQLite kèm chữ ký HMAC bắn kết quả từ Paseo plugin về Bot theo `task_id` không cần polling"
+    ],
+    "highlightsEn": [
+      "Orchestrates multiple agent providers (Antigravity, Claude Code, Codex, OpenCode, Grok, Pi) via `slp.ps1` and `slp.sh` with per-role and per-project provider/model routing",
+      "Ships 4 open Agent Skills (`.agents/skills/`): two academic research/writing skills, a high-rigour Statecharts & Invariant verification skill, and `slp-handoff` for clean cross-session context transfer",
+      "Zero-cost Cloudflare Worker + D1 SQLite Event-Bridge (`bridge/`) with HMAC-signed webhooks forwarding Paseo turn completions back to chat bots by `task_id` without polling"
+    ],
+    "longDescriptionMarkdown": "### Bối cảnh & Mục tiêu\n\nKhi làm việc song song với nhiều AI coding agent trên nhiều kho mã nguồn, khó khăn lớn nhất không còn nằm ở prompt đơn lẻ mà ở **kỷ luật phân vai, bàn giao ngữ cảnh và kiểm chứng độc lập**. **SLP Toolkit** chuẩn hóa quy trình *Supervisor – Lead – Peer* thành bộ script gọn nhẹ, chạy đồng nhất trên Windows, macOS và Linux.\n\n### Các thành phần chính\n\n- **Điều phối đa Agent (`slp.ps1`, `slp.sh`, `Paseo CLI`)**: quản lý cấu hình tập trung qua `$SLP_HOME`, chuyển đổi linh hoạt provider/model (`use` / `config`) cho từng vai trò *Lead*, *Peer A/B* (review chéo khác họ model) và *Supervisor* chỉ đọc; quản lý hộp thư `inbox/` và `archive/` tương thích sandbox.\n- **4 Open Agent Skills (`.agents/skills/`)**: gồm 2 skill nghiên cứu & trình bày học thuật, 1 skill kỹ thuật thiết kế & kiểm chứng (*Foundational Thinking, Statecharts & Invariants*) cho thay đổi rủi ro cao và `slp-handoff` chuẩn hóa bàn giao giữa các phiên làm việc.\n- **Free Cloudflare Event-Bridge (`bridge/`)**: kết hợp plugin `agent.turn.after` của Paseo với **Cloudflare Worker + D1 SQLite ($0 Free Tier)** ký HMAC để đẩy báo cáo hoàn thành theo `task_id` về Telegram / Slack / Grok Bot tức thì, không tốn tài nguyên polling.",
+    "longDescriptionMarkdownEn": "### Context & Objective\n\nWhen running multiple AI coding agents across several repositories, the bottleneck shifts from single prompts to **role discipline, clean handoffs, and independent verification**. **SLP Toolkit** codifies a *Supervisor – Lead – Peer* workflow into lightweight cross-platform scripts for Windows, macOS, and Linux.\n\n### Core Components\n\n- **Multi-Agent Orchestrator (`slp.ps1`, `slp.sh`, `Paseo CLI`)**: centralizes project routing under `$SLP_HOME`, switches provider/model combinations per role (*Lead*, cross-family *Peer* coders/reviewers, read-only *Supervisor*), and manages sandbox-friendly `inbox/` and `archive/` queues.\n- **4 Open Agent Skills (`.agents/skills/`)**: includes two academic writing/research skills, a high-rigour engineering verification skill (*Foundational Thinking, Statecharts & Invariants*), and `slp-handoff` for deterministic cross-session recovery.\n- **Free Cloudflare Event-Bridge (`bridge/`)**: pairs a Paseo `agent.turn.after` plugin with a **$0 Cloudflare Worker + D1 SQLite** webhook bridge using HMAC signatures to route completion reports by `task_id` directly to chat bots without polling.",
+    "thumbnail": "/images/projects/project-1/thumb.jpg",
+    "cover": "/images/projects/project-1/cover.jpg",
+    "tags": ["ai", "multi-agent", "paseo", "cloudflare-workers", "open-source"],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/anionzo/slp-toolkit",
+    "repoPublic": true,
+    "featured": true,
+    "role": "Author & Maintainer",
+    "roleEn": "Author & Maintainer",
+    "org": "Mã nguồn mở · anionzo",
+    "orgEn": "Open Source · anionzo",
+    "startDate": "2026-12",
+    "endDate": null,
+    "status": "maintained",
+    "accessNote": "Mã nguồn mở · Đa nền tảng",
+    "accessNoteEn": "Open Source · Cross-Platform",
+    "tech": ["PowerShell", "Bash", "Paseo CLI", "Cloudflare Workers", "D1 SQLite", "Agent Skills"],
+    "date": "2026-12-22"
   }
 ]
