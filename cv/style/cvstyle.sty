@@ -1,33 +1,31 @@
-% cvstyle.sty — CV 1 cột A4 nền trắng, chuẩn mực kỹ sư phần mềm (tiếng Việt).
+% cvstyle.sty — CV 1 cột A4 nền trắng, font Times New Roman (tiếng Việt).
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{cvstyle}[2026/12/07 Single-column Vietnamese CV]
+\ProvidesPackage{cvstyle}[2026/12/23 Single-column Vietnamese CV (Times New Roman)]
 
 % ---------- Ngôn ngữ, font ----------
 \RequirePackage{fontspec}
 \RequirePackage[vietnamese]{babel}
 \tracinglostchars=3
-\setmainfont{Inter}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-SemiBold,
-  ItalicFont=*-Italic, BoldItalicFont=*-SemiBoldItalic]
-\newfontfamily\cvname{Inter}[Extension=.otf, UprightFont=*-ExtraBold]
-\newfontfamily\cvhead{Inter}[Extension=.otf, UprightFont=*-Bold]
-\newfontfamily\cvlabel{Inter}[Extension=.otf, UprightFont=*-SemiBold, LetterSpace=10]
-\newfontfamily\cvlight{Inter}[Extension=.otf, UprightFont=*-Light]
-\setlength{\emergencystretch}{3em}
+\IfFontExistsTF{Times New Roman}{%
+  \setmainfont{Times New Roman}%
+}{%
+  \setmainfont{Liberation Serif}%
+}
+\setlength{\emergencystretch}{2em}
 \hbadness=4000
 \hyphenpenalty=5000
 \exhyphenpenalty=5000
 
-% ---------- Bảng màu trung tính trên nền trắng ----------
+% ---------- Màu sắc trung tính ----------
 \RequirePackage{xcolor}
-\definecolor{textprimary}{HTML}{111827}
-\definecolor{textbody}{HTML}{1F2937}
-\definecolor{textmuted}{HTML}{4B5563}
-\definecolor{ruleline}{HTML}{B8C4D4}
-\definecolor{ruleheader}{HTML}{64748B}
-\definecolor{bulletgray}{HTML}{374151}
+\definecolor{textprimary}{HTML}{111111}
+\definecolor{textbody}{HTML}{1F1F1F}
+\definecolor{textmuted}{HTML}{4A4A4A}
+\definecolor{ruleline}{HTML}{999999}
+\definecolor{ruleheader}{HTML}{333333}
 
 % ---------- Bố cục trang A4 1 cột ----------
-\RequirePackage[a4paper, top=1.15cm, bottom=1.05cm, left=1.25cm, right=1.25cm]{geometry}
+\RequirePackage[a4paper, top=1.1cm, bottom=1.05cm, left=1.35cm, right=1.35cm]{geometry}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -36,34 +34,34 @@
 \RequirePackage{needspace}
 \RequirePackage[hidelinks]{hyperref}
 
-% ---------- Cỡ chữ chuẩn hóa ----------
-\newcommand{\cvbodyfont}{\fontsize{8.8}{12.1}\selectfont}
-\newcommand{\cvmetafont}{\fontsize{8.3}{11.2}\selectfont}
-\newcommand{\cvtitlefont}{\cvhead\fontsize{9.3}{12.0}\selectfont}
-\newcommand{\cvsecfont}{\cvlabel\fontsize{8.5}{11.0}\selectfont}
+% ---------- Cỡ chữ chuẩn Times New Roman ----------
+\newcommand{\cvbodyfont}{\fontsize{9.4}{12.5}\selectfont}
+\newcommand{\cvmetafont}{\fontsize{8.9}{11.8}\selectfont}
+\newcommand{\cvtitlefont}{\bfseries\fontsize{9.7}{12.5}\selectfont}
+\newcommand{\cvsecfont}{\bfseries\fontsize{9.7}{12.2}\selectfont}
 
 % ---------- Header đầu trang ----------
 \newcommand{\cvheader}[3]{%
   {\centering
-    {\cvname\fontsize{20}{23}\selectfont\color{textprimary}#1}\par\vspace{2.5pt}%
-    {\cvhead\fontsize{9.8}{12.2}\selectfont\color{textmuted}#2}\par\vspace{4pt}%
+    {\bfseries\fontsize{19}{22}\selectfont\color{textprimary}#1}\par\vspace{3pt}%
+    {\fontsize{10.5}{13.2}\selectfont\color{textmuted}#2}\par\vspace{4pt}%
     {\cvmetafont\color{textmuted}#3}\par}%
-  \vspace{6.5pt}%
-  {\color{ruleheader}\hrule height 0.75pt}\par\vspace{3pt}}
+  \vspace{7pt}%
+  {\color{ruleheader}\hrule height 0.9pt}\par\vspace{2pt}}
 
 % ---------- Tiêu đề mục ----------
 \newcommand{\cvsection}[1]{%
-  \Needspace{3\baselineskip}\vspace{8.5pt}%
-  {\cvsecfont\color{textprimary}\strut\MakeUppercase{#1}}\par\vspace{2pt}%
-  {\color{ruleline}\hrule height 0.55pt}\par\vspace{5pt}}
+  \Needspace{3\baselineskip}\vspace{9pt}%
+  {\cvsecfont\color{textprimary}\MakeUppercase{#1}}\par\vspace{2pt}%
+  {\color{ruleline}\hrule height 0.6pt}\par\vspace{5pt}}
 
 % ---------- Đoạn tóm tắt ----------
 \newcommand{\cvsummary}[1]{%
   {\cvbodyfont\color{textbody}#1\par}\vspace{2pt}}
 
-% ---------- Dòng kỹ năng phân nhóm ----------
+% ---------- Dòng kỹ năng ----------
 \newcommand{\cvskillrow}[2]{%
-  {\cvbodyfont\textbf{\color{textprimary}#1:}\hspace{0.35em}\color{textbody}#2\par}\vspace{2.2pt}}
+  {\cvbodyfont\textbf{\color{textprimary}#1:}\hspace{0.35em}\color{textbody}#2\par}\vspace{2.5pt}}
 
 % ---------- Mục kinh nghiệm / dự án / học vấn ----------
 \newcommand{\cventry}[5]{%
@@ -74,11 +72,11 @@
   {\cvmetafont\color{textmuted}%
     \if\relax\detokenize{#4}\relax\else#4\enskip\textperiodcentered\enskip\fi
     #3}\par
-  \if\relax\detokenize{#5}\relax\vspace{3.5pt}\else\vspace{1.8pt}#5\vspace{5.5pt}\fi}
+  \if\relax\detokenize{#5}\relax\vspace{3.5pt}\else\vspace{2pt}#5\vspace{6pt}\fi}
 
 % ---------- Danh sách gạch đầu dòng ----------
 \newlist{cvitems}{itemize}{1}
-\setlist[cvitems]{label={\color{bulletgray}\scriptsize\textbullet}, leftmargin=1.15em, itemsep=1.8pt, topsep=1pt,
+\setlist[cvitems]{label={\color{textbody}\textbullet}, leftmargin=1.2em, itemsep=2pt, topsep=1.5pt,
   parsep=0pt, partopsep=0pt, before=\cvbodyfont}
 
 \endinput
